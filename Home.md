@@ -21,6 +21,9 @@ The available protocols:
 * [MQTT](https://github.com/mikey0000/pyluba/wiki/MQTT)
 * HTTP API ([user](https://github.com/mikey0000/pyluba/wiki/user-HTTP-API) and [device](https://github.com/mikey0000/pyluba/wiki/device-HTTP-API))
 
+Platform support
+* [Home Assistant](https://github.com/mikey0000/HA-Luba)
+
 # Remote control
 If you wish to remote control your luba I have already created code to control luba using a gamepad (ps4/xbox) controller, This allows you to bypass the safety restrictions (including speed) for manual mow amongst other fun things. This includes wheel control. See the joystick code in tests.
 
