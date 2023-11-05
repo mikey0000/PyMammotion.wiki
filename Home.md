@@ -24,7 +24,7 @@ The available protocols:
 Platform support
 * [Home Assistant](https://github.com/mikey0000/HA-Luba)
 
-# Remote control
+## Remote control
 If you wish to remote control your luba I have already created code to control luba using a gamepad (ps4/xbox) controller, This allows you to bypass the safety restrictions (including speed) for manual mow amongst other fun things. This includes wheel control. See the joystick code in tests.
 
 
