@@ -12,7 +12,16 @@ Most of this information is extracted from the `com.agilexrobotics.api` package 
 
 ## POST `/user/oauth/token` (login)
 
-Query parameters: `username=<email>&password=<password>&client_id=MADKALUBAS&client_secret=GshzGRZJjuMUgd2sYHM7&grant_type=password` (where `<email>` and `<password>` are the users email and password in clear text)
+Query parameters: `username=<email>&password=<password>&client_id=MADKALUBAS&client_secret=GshzGRZJjuMUgd2sYHM7&grant_type=password` (where `<email>` and `<password>`
+Each param is encrypted using AES in the app, using the encrypt function and fixed AES_PASW, IV which are generated from a random string and number.
+
+plaintext works as well, see the python code LubaHTTP.login
+
+```java
+
+e.g encrypt(str, "OF61W0RAZN07BIW8", "9432132788568733");
+
+```
 
 Response body (if successful):
 ```json
