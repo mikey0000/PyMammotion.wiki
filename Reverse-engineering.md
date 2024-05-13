@@ -13,11 +13,15 @@ The Mammotion app is, luckily, quite "chatty" in the logs. Using logcat (for exa
 ### Decompiling
 
 1. Download the `.apk` (Google `download apk`) for the app ("Mammotion", `com.agilexrobotics`)
-2. Go to `javadecompilers.com`, upload the APK, let it do its thing, download the result
+2. Go to `javadecompilers.com`, upload the APK, let it do its thing, download the result or use visual studio code with the APK Lab tool.
 
 ## Protobufs
 
+* Reverse engineering [Protobuf](https://github.com/mikey0000/pyluba/wiki/Protobuf)
+
+
 Tools to reverse engineer protobuf definitions: [protobuf-inspector](https://github.com/mildsunrise/protobuf-inspector), [pbtk](https://github.com/marin-m/pbtk)
+[protoc](https://grpc.io/docs/protoc-installation/)
 
 # Communication pathways
 
@@ -43,8 +47,13 @@ That is:
 
 * The App can communicate directly with the Luba using [BLE](https://github.com/mikey0000/pyluba/wiki/BLE) (Bluetooth Low Energy)
 * Additionally, the app seems to communicate with the Luba using [CoAP](https://github.com/mikey0000/pyluba/wiki/CoAP)
-* When out of Bluetooth-range, it may also be possible to communicate locally using [MQTT](https://github.com/mikey0000/pyluba/wiki/MQTT) (not confirmed)
+* When out of Bluetooth-range, it may also be possible to communicate locally using [MQTT](https://github.com/mikey0000/pyluba/wiki/MQTT) (not confirmed probably requires spoofing a dns address)
 * Mammotion provides two REST APIs:
   * [`user`](https://github.com/mikey0000/pyluba/wiki/user-HTTP-API) for managing users accounts and logging in
   * [`device`](https://github.com/mikey0000/pyluba/wiki/device-HTTP-API) for managing tasks, jobs, etc.
 * Finally, it is possible to control the Luba remotely using [MQTT](https://github.com/mikey0000/pyluba/wiki/MQTT) via the Alibaba Cloud
+
+
+## Frida
+
+I'm not going to go into much detail here but Frida can be used to look at values in classes without decompiling the APK, its very useful and its whats being used to work on the encryption for Wifi communication.

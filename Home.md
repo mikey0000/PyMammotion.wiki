@@ -11,6 +11,7 @@ Protobuf protocols have all been reverse engineered and are present in the proje
 * Bluetooth: Bluetooth communication is working and done.
 * Wifi: in progress
 * MQTT: in progress
+* Protobuf files -> in progress
 * Sending messages to Luba to perform actions: Mostly done and would be very easy to implement the rest as most functions are done.
 * Reading messages from Luba: In progress/partially started, most of this is easy as well and just requires time to implement the logic
 
@@ -25,7 +26,6 @@ Platform support
 * [Home Assistant](https://github.com/mikey0000/HA-Luba)
 
 ## Remote control
-If you wish to remote control your luba I have already created code to control luba using a gamepad (ps4/xbox) controller, This allows you to bypass the safety restrictions (including speed) for manual mow amongst other fun things. This includes wheel control. See the joystick code in tests.
+If you wish to remote control your luba I have already created code to control luba using a gamepad (ps4/5/xbox) controller, This allows you to bypass the safety restrictions (including speed) for manual mow amongst other fun things. This includes wheel control. See the joystick code in tests.
 
-
-With the advent of the discovery of another reverse engineering effort project there is a merge process in progress of the two libraries to here.
+## We need you!
