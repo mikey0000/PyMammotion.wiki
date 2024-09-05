@@ -9,23 +9,21 @@ Protobuf protocols have all been reverse engineered and are present in the proje
 ## Progress status report
 
 * Bluetooth: Bluetooth communication is working and done.
-* Wifi: in progress
-* MQTT: in progress
-* Protobuf files -> in progress
-* Sending messages to Luba to perform actions: Mostly done and would be very easy to implement the rest as most functions are done.
-* Reading messages from Luba: In progress/partially started, most of this is easy as well and just requires time to implement the logic
+* Wifi: done.
+* MQTT: done.
+* Protobuf files -> done.
+* Sending messages to Luba to perform actions: Done.
+* Reading messages from Luba: Done.
 
 
 The available protocols:
 
-* [BLE](https://github.com/mikey0000/pyluba/wiki/BLE)
-* [MQTT](https://github.com/mikey0000/pyluba/wiki/MQTT)
-* HTTP API ([user](https://github.com/mikey0000/pyluba/wiki/user-HTTP-API) and [device](https://github.com/mikey0000/pyluba/wiki/device-HTTP-API))
+* [BLE](https://github.com/mikey0000/PyMammotion/wiki/BLE)
+* [MQTT](https://github.com/mikey0000/PyMammotion/wiki/MQTT)
+* HTTP API ([user](https://github.com/mikey0000/PyMammotion/wiki/user-HTTP-API) and [device](https://github.com/mikey0000/PyMammotion/wiki/device-HTTP-API))
 
 Platform support
-* [Home Assistant](https://github.com/mikey0000/HA-Luba)
+* [Home Assistant](https://github.com/mikey0000/Mammotion-HA)
 
 ## Remote control
 If you wish to remote control your luba I have already created code to control luba using a gamepad (ps4/5/xbox) controller, This allows you to bypass the safety restrictions (including speed) for manual mow amongst other fun things. This includes wheel control. See the joystick code in tests.
-
-## We need you!
