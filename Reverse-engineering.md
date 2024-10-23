@@ -46,8 +46,8 @@ C4Context
 That is:
 
 * The App can communicate directly with the Luba using [BLE](https://github.com/mikey0000/pyluba/wiki/BLE) (Bluetooth Low Energy)
-* Additionally, the app seems to communicate with the Luba using [CoAP](https://github.com/mikey0000/pyluba/wiki/CoAP)
-* When out of Bluetooth-range, it may also be possible to communicate locally using [MQTT](https://github.com/mikey0000/pyluba/wiki/MQTT) (not confirmed probably requires spoofing a dns address)
+* Additionally, Luba runs a coAP server, the app does not use it [CoAP](https://github.com/mikey0000/pyluba/wiki/CoAP)
+* When out of Bluetooth-range, cloud MQTT is the only option as the device has root cert verification [MQTT](https://github.com/mikey0000/pyluba/wiki/MQTT) (requires spoofing a dns address and replacing root cert on ESP32)
 * Mammotion provides two REST APIs:
   * [`user`](https://github.com/mikey0000/pyluba/wiki/user-HTTP-API) for managing users accounts and logging in
   * [`device`](https://github.com/mikey0000/pyluba/wiki/device-HTTP-API) for managing tasks, jobs, etc.
@@ -56,4 +56,4 @@ That is:
 
 ## Frida
 
-I'm not going to go into much detail here but Frida can be used to look at values in classes without decompiling the APK, its very useful and its whats being used to work on the encryption for Wifi communication.
+I'm not going to go into much detail here but Frida can be used to look at values in classes without decompiling the APK, its very useful and its whats was used to work on the encryption for Wifi communication.

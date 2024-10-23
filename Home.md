@@ -8,12 +8,12 @@ Protobuf protocols have all been reverse engineered and are present in the proje
 
 ## Progress status report
 
-* Bluetooth: Bluetooth communication is working and done.
-* Wifi: done.
-* MQTT: done.
-* Protobuf files -> done.
-* Sending messages to Luba to perform actions: Done.
-* Reading messages from Luba: Done.
+* Bluetooth: Done
+* Wifi: Done
+* MQTT: Done
+* Protobuf files: Done
+* Sending messages to Luba to perform actions: Done
+* Reading messages from Luba: Done
 
 
 The available protocols:
